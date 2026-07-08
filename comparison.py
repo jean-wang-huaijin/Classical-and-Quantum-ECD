@@ -15,7 +15,7 @@ E = 1.0
 LAMBDA_C = 0.5
 U0 = 1
 
-OMEGA_LIST = np.logspace(0.5, 2, num=40)
+OMEGA_LIST = np.logspace(0.4, 2, num=40)
 
 QECD_T_MAX_INITIAL = 0.7
 QECD_T_MAX_FACTOR = 2.0

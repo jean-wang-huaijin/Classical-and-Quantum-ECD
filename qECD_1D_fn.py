@@ -55,7 +55,7 @@ def simulate(
     V0=1.0,
     x_min=-6.0, 
     x_max=6.0, 
-    N_x=2048,
+    N_x=25000,
     t_max=1.0, 
     N_t=5000,
     x0=None, 
